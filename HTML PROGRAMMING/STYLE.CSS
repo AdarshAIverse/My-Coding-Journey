@@ -1,0 +1,36 @@
+
+/* Block element */
+.header {
+    display: block;
+    background-color: lightgray;
+    text-align: center;
+    padding: 10px;
+}
+
+/* Inline-block navigation */
+.menu a {
+    display: inline-block;
+    background-color: lightblue;
+    padding: 8px;
+    margin: 5px;
+    text-decoration: none;
+}
+
+/* Float navigation */
+.menu2 a {
+    float: left;
+    background-color: lightgreen;
+    padding: 8px;
+    margin: 5px;
+    text-decoration: none;
+}
+
+/* Clear property */
+.clear {
+    clear: both;
+}
+
+/* Inline element */
+.header {
+    color: black;
+}

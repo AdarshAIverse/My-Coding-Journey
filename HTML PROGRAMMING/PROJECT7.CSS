@@ -1,0 +1,70 @@
+/* MAIN PARENT DIV */
+.BLOCK1 {
+    background-color: #f5f6fa;
+    width: 90%;
+    height: 400px;
+    margin: 20px auto;
+    padding: 5px;
+    border: 1px solid black;
+}
+
+/* HEADER */
+.HEADER {
+    background-color: black;
+    text-align: center;
+    color: white;
+    margin: 0;
+    padding: 1px;
+}
+
+.HEADER h1 {
+    font-size: 16px;
+}
+
+/* PRODUCT SECTION */
+.BLOCK2 {
+    background-color: white;
+    width: 400px;
+    margin: 15px auto;
+    padding: 15px;
+    BOX-SIZING:BORDER-BOX;
+}
+
+/* IMAGE */
+.BLOCK2 img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+}
+
+/* PRODUCT NAME */
+.BLOCK2 h3 {
+    font-size: 10px;
+    margin: 4px 0;
+}
+
+/* DESCRIPTION */
+.BLOCK2 p {
+    font-size: 8px;
+    color: gray;
+}
+
+/* PRICE */
+.BLOCK2 h4 {
+    font-size: 10px;
+    color: green;
+}
+
+.BLOCK2 del {
+    color: gray;
+}
+
+/* BUTTON */
+.BLOCK2 button {
+    background-color: #0066cc;
+    color: white;
+    width: 100%;
+    padding: 7px;
+    border: none;
+}
+

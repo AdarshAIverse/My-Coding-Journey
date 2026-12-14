@@ -4,7 +4,7 @@
         <TITLE>FORMS</TITLE>
     </HEAD>
     <BODY>
-        <H1 ALIGN="CENTER">FORMS</H1>
+        <H1 ALIGN="CENTER">STUDENT REGISTRATION FORM</H1>
         <DIV>
             <FORM ACTION="PROJECT1.HTML">
                 <FIELDSET>
@@ -35,7 +35,9 @@
                 <TD><LABEL FOR="GENDER1">MALE</LABEL>
                 <INPUT TYPE="RADIO" ID="GENDER1" VALUE="MALE" NAME="GENDER">
                 <LABEL FOR="GENDER2">FEMALE</LABEL>
-                <INPUT TYPE="RADIO" ID="GENDER2" VALUE="FEMALE" NAME="GENDER"></TD>
+                <INPUT TYPE="RADIO" ID="GENDER2" VALUE="FEMALE" NAME="GENDER">
+                <LABEL FOR="GENDER3">OTHER</LABEL>
+                <INPUT TYPE="RADIO" ID="GENDER3" VALUE="OTHER" NAME="GENDER"></TD>
                 </TR>
                 <TR ALIGN="CENTER">
                 <TD><LABEL FOR="DOB">ENTER DOB : </LABEL></TD>
@@ -56,11 +58,24 @@
                 </SELECT></TD>
                 </TR>
                 <TR ALIGN="CENTER">
-                <TD><LABEL FOR="FEEDBACK">FEEDBACK</LABEL></TD>
-                <TD><TEXTAREA  ID="FEEDBACK" NAME="FEEDBACK" PLACEHOLDER="ENTER FEEDBACK..."></TEXTAREA></TD>
+                <TD><LABEL FOR="COURSE">COURSE: </LABEL></TD>
+                <TD><SELECT NAME="COURSE" ID="COURSE">
+                    <OPTION VALUE="BTECH CSE">CSE</OPTION>
+                    <OPTION VALUE="BTECH CSE AIML" SELECTED>CSE AIML</OPTION>
+                    <OPTION VALUE="BTECH IT">IT</OPTION>
+                    <OPTION VALUE="BTECH ECE">ECE</OPTION>
+                    <OPTION VALUE="BTECH CSE DATASCIENCE">AEROSPACE</OPTION>
+                </SELECT></TD>
+                </TR>
+                <TR ALIGN="CENTER">
+                <TD><LABEL FOR="ADDRESS">ADDRESS</LABEL></TD>
+                <TD><TEXTAREA  ID="ADDRESS" NAME="ADDRESS" PLACEHOLDER="ENTER YOUR ADDRESS..."></TEXTAREA></TD>
                 </TR>
                 <TR ALIGN="CENTER" COLSPAN="2">
                 <TD COLSPAN="2"><BUTTON TYPE="SUBMIT">SUBMIT FORM</BUTTON></TD>
+                </TR>
+                <TR ALIGN="CENTER" COLSPAN="2">
+                <TD COLSPAN="2"><BUTTON TYPE="RESET">CLEAR FORM</BUTTON></TD>
                 </TR>
                 </FIELDSET>
                 </TABLE>
@@ -69,5 +84,9 @@
             </FORM>
 
         </DIV>
+        <P ALIGN="CENTER">&COPY; STUDENT REGISTRATION PORTAL</P>
+        <P>ADARSH DUBEY</P>
+        <P>CSE AIML-1</P>
+        <P>ADMISSION NO-2026B15310126</P>
     </BODY>
 </HTML>
